@@ -1,0 +1,11 @@
+{
+  "format": "word_collector.catalog",
+  "schema_version": 1,
+  "map_version": "drawable-dec08",
+  "config": {
+    "url": "https://raw.githubusercontent.com/sbtwork/word_collector_resource_pack/main/catalog/level_config_v4.json",
+    "sha256": "8177b5bdc5160256749c8cd5d41c5a7644bc3ba149ff80c31d4a5698f77f0e6a",
+    "size": 702365
+  },
+  "blocks": []
+}
