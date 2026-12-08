@@ -1,0 +1,17 @@
+flash_cards 39ba631067c7bbe63eceba70bc0e5b05b34ac6cf
+map_sha256 8177b5bdc5160256749c8cd5d41c5a7644bc3ba149ff80c31d4a5698f77f0e6a
+levels 51-100 each have 20 words; 1000 unique; no extras; every level block=2
+included 1000
+zip_bytes 47058525
+zip_sha256 2b5b79e03e8dd431aae47670ac8d0f4bdb7e23375c28573836514141fd92cb18
+manifest_sha256 1a1f79890c874d1553a8ec47a8102377291c8ca70c5413acabdf0ffdeb42c43b
+file_count_in_zip 2004
+MISSING_PICTURES
+(none)
+MISSING_CLIPS
+(none)
+PNG_CONVERTED_TO_WEBP
+level 58: giant from /tmp/english_flash_cards/cutouts/giant.png
+level 58: lemon from /tmp/english_flash_cards/cutouts/lemon.png
+level 61: coffee from /tmp/english_flash_cards/cutouts/coffee.png
+level 67: zip from /tmp/english_flash_cards/cutouts/zip.png
